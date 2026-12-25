@@ -133,7 +133,7 @@ const portfolioData = {
       "institution": "Parul University, Vadodara — Gujarat",
       "degree": "B.Tech in Computer Science Engineering with Artificial Intelligence Specialization",
       "year": "2023 – 2027",
-      "gpa": "CGPA: 6.74"
+      "gpa": "CGPA: 7.02"
     }
   ],
   "certifications": [
