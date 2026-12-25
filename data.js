@@ -168,10 +168,6 @@ const portfolioData = {
     "leetcode": "https://leetcode.com/preetsompura",
     "desc": "I'm open to internship opportunities, collaborations, and exciting projects. Let's build something amazing together!"
   },
-  "resume": {
-    "source": "upload",
-    "url": "",
-    "pdfName": "PreetSompura_R.pdf",
-  },
+
   "footer": "© 2026 <strong>Preet Sompura</strong>. Crafted with passion & a lot of coffee ☕"
 };
